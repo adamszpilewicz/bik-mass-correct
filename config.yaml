@@ -1,0 +1,5 @@
+input_csv: "/Users/adamszpilewicz/Documents/pkobp/bik-mass-correct/sample_input.csv"
+output_dir: "/Users/adamszpilewicz/Documents/pkobp/bik-mass-correct/output_sql"
+db:
+  schema: public
+  table: my_table
